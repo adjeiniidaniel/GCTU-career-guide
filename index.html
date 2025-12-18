@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">GCTU Career Guide</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#programmes">Programmes</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <h1>Find Your Future Career at GCTU</h1>
+        <p>Explore career pathways linked to GCTU programmes and discover your potential</p>
+        <a href="#programmes" class="cta-button">Explore Programmes</a>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="about">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Discover Opportunities</h3>
+                <p>Explore diverse career paths tailored to each academic programme at GCTU</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💼</div>
+                <h3>Career Progression</h3>
+                <p>See clear career progression from entry-level to senior positions in your field</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Programme Insights</h3>
+                <p>Learn about undergraduate, diploma, and postgraduate programmes at GCTU</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMMES SECTION -->
+    <section class="programmes" id="programmes">
+        <div class="programmes-container">
+            <h2 class="section-title">Explore Academic Programmes</h2>
+            
+            <!-- FILTERS -->
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="departmentFilter">Filter by Faculty</label>
+                    <select id="departmentFilter">
+                        <option value="">All Faculties</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="searchInput">Search Programmes</label>
+                    <input type="text" id="searchInput" placeholder="Search by name...">
+                </div>
+                <button class="reset-button" id="resetFilters">Reset Filters</button>
+            </div>
+
+            <!-- PROGRAMMES GRID -->
+            <div class="programmes-grid" id="programmesGrid">
+                <!-- Programme cards will be inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 GCTU Career Path Guide. Official programmes from <a href="https://www.gctu.edu.gh" target="_blank">Ghana Communication Technology University</a></p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Helping students discover their career potential.</p>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="careerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close-modal" id="closeModal">&times;</button>
+                <h2 id="modalProgrammeName"></h2>
+                <div class="modal-department" id="modalDepartment"></div>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
